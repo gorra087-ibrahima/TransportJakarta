@@ -1,0 +1,118 @@
+body{
+  align-content: center;
+  margin: 0px;
+  background: whitesmoke;
+}
+
+nav{
+  position:fixed;
+  background: lightblue;
+  width:100%;
+  height:5%;
+  z-index:5;
+}
+.naver{
+  position:relative;
+  width:100%;
+  height:50px;
+}
+.images{
+  position:relative;
+  width:100%;
+  height:20rem;
+  border-radius:1rem;
+}
+.bouton{
+  width:9rem;
+  height:9rem;
+  background:white;
+  box-shadow:8px 10px 5px lightblue;
+  border-radius:1rem;
+  align-content: center;
+  text-align: center;
+  font-size:1rem;
+  animation : bouteur 2s infinite;
+  
+}
+@keyframes bouteur{
+  
+  50%{
+    color:lightblue;
+  }
+  75%{
+    color:lightblue;
+  }
+  100%{
+    color: cornflowerblue;
+  }
+}
+a{
+  text-decoration: none;
+}
+.bouton:hover{
+  transform: scale(1.1);
+  transition: 2s;
+  background:white;
+  box-shadow:8px 10px 5px red;
+  border-radius:1rem;
+  font-weight:bold;
+}
+
+.flechir{
+  position: relative;
+  margin-top:13rem;
+  display:flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  row-gap:3rem;
+  gap:2rem;
+  width:30rem;
+  height:auto;
+  align-content: center;
+  align-items: center;
+  top:5rem;
+  left:2rem;
+}
+.posi1{
+  position:absolute;
+  background:lime;
+  width:10rem;
+  height:10rem;
+  border-radius:50%;
+  left:25rem;
+  top:18rem;
+  z-index:0;
+}
+.posi2{
+  position:absolute;
+  background: blue;
+  border-radius:50%;
+  width:8rem;
+  height:8rem;
+  left:25rem;
+  top:18rem;
+  z-index:1;
+}
+.posi3{
+  position:absolute;
+  background:red;
+  border-radius:50%;
+  width:5rem;
+  height:5rem;
+  left:25rem;
+  top:18rem;
+  border-radius:50%;
+  z-index:2;
+}
+
+.fouter{
+  margin-top:20rem;
+  position:relative;
+  top:auto;
+  width:100%;
+  height:6rem;
+  background: lavender;
+  text-align: center;
+  align-content: center;
+}
+
