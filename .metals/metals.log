@@ -33,3 +33,9 @@ AVERTISSEMENT: Unmatched cancel notification for request id 7
 juil. 28, 2026 8:05:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
 AVERTISSEMENT: Unmatched cancel notification for request id 2
 2026.07.28 20:08:52 INFO  no build target found for C:\gestionApprenant\gestionMotos\src\main\java\com\IbrahimaGdiouf\gestionMotos\GestionMotosApplication.java. Using fallback presentation compiler.
+juil. 28, 2026 9:43:28 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.07.28 21:45:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\CommuneApplication.java. Using fallback presentation compiler.
+2026.07.28 21:45:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\CommuneApplication.java. Using fallback presentation compiler.
+2026.07.28 21:45:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\CommuneApplication.java. Using fallback presentation compiler.
+2026.07.28 21:48:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\CommuneApplication.java. Using fallback presentation compiler.
