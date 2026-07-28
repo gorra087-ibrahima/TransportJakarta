@@ -1,13 +1,13 @@
-package com.IbrahimaGdiouf.gestionMotos;
+package IgoraDIOUF.gestionmotos.commune;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class GestionMotosApplication {
+public class CommuneApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(GestionMotosApplication.class, args);
+		SpringApplication.run(CommuneApplication.class, args);
 	}
 
 }

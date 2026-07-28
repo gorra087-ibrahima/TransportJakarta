@@ -1,10 +1,10 @@
-package com.IbrahimaGdiouf.gestionMotos;
+package IgoraDIOUF.gestionmotos.commune;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class GestionMotosApplicationTests {
+class CommuneApplicationTests {
 
 	@Test
 	void contextLoads() {
