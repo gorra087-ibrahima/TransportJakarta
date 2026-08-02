@@ -5,12 +5,11 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-//import jakarta.persistence.OneToMany;
-import jakarta.persistence.Table;
+//import jakarta.persistence.Table;
 
 
 @Entity
-@Table(name="connexion")
+//@Table(name="connexion")
 
 public class Utilisateur {
     @Id
@@ -30,19 +29,11 @@ public Utilisateur(Long idUtilisateur, String email, String motDePasse, String r
         this.idUtilisateur = idUtilisateur;
         this.email = email;
         this.motDePasse = motDePasse;
+        this.role = role;
     }
 
 
 //declaration des getters et setters
-public Long getIdUtilisateur() {
-    return idUtilisateur;
-}
-
-
-public void setIdUtilisateur(Long idUtilisateur) {
-    this.idUtilisateur = idUtilisateur;
-}
-
 
 public String getEmail() {
     return email;
@@ -58,7 +49,7 @@ public String getMotDePasse() {
     return motDePasse;
 }
 
-public void setMotpasse(String motDePasse) {
+public void setMotDePasse(String motDePasse) {
     this.motDePasse = motDePasse;
 }
 
@@ -68,6 +59,14 @@ public void setMotpasse(String motDePasse) {
 
     public void setRole(String role) {
         this.role = role;
+    }
+
+    public Long getIdUtilisateur() {
+        return idUtilisateur;
+    }
+
+    public void setIdUtilisateur(Long idUtilisateur) {
+        this.idUtilisateur = idUtilisateur;
     }
     
 

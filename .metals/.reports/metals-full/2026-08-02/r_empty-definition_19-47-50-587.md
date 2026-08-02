@@ -1,3 +1,14 @@
+error id: file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/Entites/PayementMoto.java:_empty_/LocalDate#
+file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/Entites/PayementMoto.java
+empty definition using pc, found symbol in pc: _empty_/LocalDate#
+empty definition using semanticdb
+empty definition using fallback
+non-local guesses:
+
+offset: 506
+uri: file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/Entites/PayementMoto.java
+text:
+```scala
 package IgoraDIOUF.gestionmotos.commune.Entites;
 
 import jakarta.persistence.Entity;
@@ -16,7 +27,7 @@ public class PayementMoto {
 
     private String prenomTransporteur;
     private String nomTransporteur;
-    private String datePaiement;
+    private Loca@@lDate datePaiement;
     private String prenomAgent;
     private String nomAgent;
 
@@ -81,3 +92,10 @@ public class PayementMoto {
         this.nomAgent = nomAgent;
     }
 }
+
+```
+
+
+#### Short summary: 
+
+empty definition using pc, found symbol in pc: _empty_/LocalDate#
