@@ -29,7 +29,7 @@ public class PaiementService {
         return repositori.save(paiement);
     }
 
-    public List<PaiementMoto> chercherTouslespaiements(PaiementMoto paiement){
+    public List<PaiementMoto> chercherTouslespaiements() {
         return repositori.findAll();
     }
 }

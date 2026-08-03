@@ -2,12 +2,13 @@ package IgoraDIOUF.gestionmotos.commune.Entites;
 
 import java.time.LocalDate;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-//import jakarta.persistence.Table;
+import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Positive;
@@ -21,27 +22,28 @@ public class PaiementMoto {
     private Long idPaiement;
 
 
-    @NotNull(message = "Ce champ est obligatoire")
+    @NotBlank(message = "Ce champ est obligatoire")
     private String prenomTransporteur;
 
-    @NotNull(message = "Ce champ est obligatoire")  
+    @NotBlank(message = "Ce champ est obligatoire")
     private String nomTransporteur;
 
     @NotNull(message = "Ce champ est obligatoire")
-    @Positive(message="le Montant doit etre superieur à zero")
+    @Positive(message = "le Montant doit etre superieur à zero")
     private Double montantPaiement;
 
-    
+    @NotBlank(message = "Ce champ est obligatoire")
     @Pattern(regexp = "^[0-9]{9}$", message = "Numero incorrect")
     private String telephoneTransporteur;
 
-    @NotNull(message = "Ce champ est obligatoire")
+    @NotBlank(message = "Ce champ est obligatoire")
     private String prenomAgent;
 
-    @NotNull(message = "Ce champ est obligatoire")
+    @NotBlank(message = "Ce champ est obligatoire")
     private String nomAgent;
 
     @NotNull(message = "Ce champ est obligatoire")
+    @JsonFormat(pattern = "yyyy-MM-dd")
     private LocalDate datePaiement;
 
     public PaiementMoto() {
