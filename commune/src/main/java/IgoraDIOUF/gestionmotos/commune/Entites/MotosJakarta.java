@@ -9,7 +9,7 @@ import java.time.LocalDate;
 
 @Entity
 //@Table(name = "moto")
-public class MotosJakarta extends Utilisateur {
+public class MotosJakarta {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
