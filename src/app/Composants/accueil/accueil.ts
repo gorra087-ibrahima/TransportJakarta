@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-accueil',
@@ -6,4 +6,9 @@ import { Component } from '@angular/core';
   templateUrl: './accueil.html',
   styleUrl: './accueil.css',
 })
-export class Accueil {}
+export class Accueil {
+ carte =[
+    { photo:"", titre:"titrecarte", contenu:"contenu" }
+  ];
+  
+}
