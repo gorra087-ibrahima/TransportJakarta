@@ -1,1 +1,112 @@
-<p>payement works!</p>
+<div>
+   
+    <div class="min-w-full max-w-lg">
+        <h1 class=" text-center items-center content-center bg-blue-500 font-bold  text-4xl font-serif text-white w-lg rounded-3xl">
+            PAIEMENT DES TAXES</h1>
+        <form [formGroup] ="payementsForme" (ngSubmit)="onValider()" class="flex flex-col gap-4 p-4 w-ful">
+             <!--div class="inline-block mr-2">
+            <label for="Numeros" class="mr-4">C.I.N</label>
+             <input type="text" placeholder="Numero de paiement" id="Numeros" formControlName="identificationNationale"
+             class="rounded-full w-lg h-8 bg-white  ml-35 focus-within:border-2 focus-within:outline-blue-500 text-xl font-serif"
+             >
+        
+             </div-->
+
+             <div class="inline-block mr-2">
+             <label for="prenomTransporteur">Prenoms du Transporteur</label>
+            <input type="text" placeholder="prenom"
+             id="prenomTransporteur" formControlName="prenomTransporteur"
+              class="rounded-full w-lg h-8 bg-white  ml-6 focus-within:border-2 focus-within:outline-blue-500 text-sm font-serif">
+         
+            @if (payementsForme.get('prenomTransporteur')?.hasError('required')&& payementsForme.get('prenomTransporteur')?.touched) {
+            <p  class="text-red-400 text-sm">Le Champ ne doit pas etre vide</p>
+          }  
+        </div>
+
+             <div class="inline-block mr-2">
+            <label for="nomTransporteur">Nom du transporteur</label>
+            <input type="text" placeholder="nom" id="nomTransporteur" formControlName="nomTransporteur" 
+            class="rounded-full w-lg h-8 bg-white  ml-10 focus-within:border-2 focus-within:outline-blue-500">
+           @if (payementsForme.get('nomTransporteur')?.hasError('required')&& payementsForme.get('nomTransporteur')?.touched) {
+            <p  class="text-red-400 text-sm">Le Champ ne doit pas etre vide</p>
+          }  
+        </div>
+
+           <div class="inline-block mr-2">
+            <label for="paiement">Montant du paiement</label>
+            <input type="text" placeholder="Montant" id="paiement" formControlName="montantPaiement" 
+            class="rounded-full w-lg h-8 bg-white  ml-8 focus-within:border-2 focus-within:outline-blue-500">
+           @if (payementsForme.get('montantPaiement')?.hasError('required')&& payementsForme.get('montantPaiement')?.touched) {
+            <p  class="text-red-400 text-sm">Le Champ ne doit pas etre vide</p>
+          }  
+        </div>
+
+
+            <div class="inline-block mr-2">
+            <label for="telephone"> N° Telephone</label>
+            <input type="tel" placeholder=" telephone" id="telephone" formControlName="telephoneTransporteur"
+            class="rounded-full w-lg h-8 bg-white  ml-20 focus-within:border-2 focus-within:outline-blue-500">
+           @if (payementsForme.get('telephoneTransporteur')?.hasError('pattern')&& payementsForme.get('telephoneTransporteur')?.touched) {
+            <p  class="text-red-400 text-sm">Le nombre de chiffre doit etre egal à neuf</p>
+          }  
+        </div>
+
+            <div class="inline-block mr-2">
+            <label for="agent">Prenom de l'agent</label>
+            <input type="text" placeholder="PrenomsAgent" id="agent" formControlName="prenomAgent" 
+            class="rounded-full w-lg h-8 bg-white  ml-12 focus-within:border-2 focus-within:outline-blue-500">
+          @if (payementsForme.get('prenomAgent')?.hasError('required')&& payementsForme.get('prenomAgent')?.touched) {
+            <p  class="text-red-400 text-sm">Le Champ ne doit pas etre vide</p>
+          }   
+        </div>
+
+            <div class="inline-block mr-2">
+            <label for="nomAgent">Nom de l'agent</label>
+            <input type="text" placeholder="NomAgent" id="nomAgent" formControlName="nomAgent" 
+            class="rounded-full w-lg h-8 bg-white  ml-15 focus-within:border-2 focus-within:outline-blue-500">
+            @if (payementsForme.get('nomAgent')?.hasError('required')&& payementsForme.get('nomAgent')?.touched) {
+            <p  class="text-red-400 text-sm">Le Champ ne doit pas etre vide</p>
+          }  
+            </div>
+
+            <div class="inline-block mr-2">
+            <label for="dater">Date d'incription</label>
+            <input type="date" placeholder="date de paiement" id="dater" formControlName="datePaiement" 
+            class="rounded-full w-lg h-8 bg-white  ml-12 focus-within:border-2 focus-within:outline-blue-500 text-sm text-gray-600">
+            @if (payementsForme.get('datePaiement')?.hasError('required')&& payementsForme.get('datePaiement')?.touched) {
+            <p  class="text-red-400 text-sm">Le Champ ne doit pas etre vide</p>
+          }  
+            </div>
+            
+            <input type="submit" value="Valider"  [disabled]="payementsForme.invalid" class="bg-green-700 min-w-full h-10 rounded-full hover:bg-white hover:text-blue-600 disabled:bg-green-400">
+             <input type="button" value="Lister" (click)="onLister()" class="bg-lime-500 min-w-full h-10 rounded-ful hover:text-white"> 
+        
+          
+      </form>
+    </div>
+  
+</div>
+<div>
+    <h1 class="mb-6 text-center rounded-t-mditems-center content-center bg-blue-500 font-bold  text-4xl font-serif text-white w-lg rounded-3xl">
+        LISTE DES PAIEMENTS</h1>
+    <table class=" w-lg  min-w-full mb-20 ml-10">
+      <thead class="font-bold bg-gray-50 rounded-3xl "><td class="border-2 border-gray-600">PrenompTransporteur</td> <td class="border-2 border-gray-600">NomTransporteur</td> <td class="border-2 border-gray-600">Montant</td> <td class="border-2 border-gray-600">Telephone</td><td class="border-2 border-gray-600">prenomAgent</td> <td class="border-2 border-gray-600">nomAgent</td> <td class="border-2 border-gray-600">datePaiement</td></thead>
+@for (listes of listePaiement; track listes.idPaiement) {
+  
+<tbody class="mt-4" >
+  <tr>
+  <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.prenomTransporteur }}</td>
+   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.nomTransporteur }} </td>
+   <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.montantPaiement }}</td>
+   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.telephoneTransporteur }} </td>
+
+   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.prenomAgent }} </td>
+   <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.nomAgent }}</td>
+   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.datePaiement }} </td>
+   <td class="text-blue-700 font-bold text-sm "> <button (click)="onSupprimer()" class="bg-red-500  h-6 rounded-md text-white"> supprimer</button> <input type="button" value="Modifierr" (click)="onModifier()" class="bg-blue-400  h-6 rounded-full hover:text-white ">  </td>
+  </tr>
+</tbody>}
+</table>
+</div>
+  
+

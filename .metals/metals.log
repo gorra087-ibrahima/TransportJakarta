@@ -13269,3 +13269,766 @@ août 05, 2026 6:07:54 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint not
 INFOS: Unsupported notification method: $/setTrace
 août 05, 2026 6:14:44 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFOS: Unsupported notification method: $/setTrace
+août 05, 2026 8:44:23 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.08.05 22:14:52 INFO  Shutting down server
+2026.08.05 22:14:52 INFO  Memory monitor stopped
+2026.08.05 22:14:52 INFO  shutting down Metals
+2026.08.05 22:14:52 INFO  Exiting server
+2026.08.05 22:14:52 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+
+2026.08.06 15:26:50 INFO  Started: Metals version 1.6.8 in folders 'C:\gestionApprenant' for client Visual Studio Code 1.132.0.
+2026.08.06 15:26:50 INFO  time: initialize in 0.16s
+2026.08.06 15:26:50 INFO  Memory monitor started
+2026.08.06 15:26:55 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.08.06 15:27:45 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.06 15:27:49 INFO  Created report: Optional[file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/Controleurs/PaiementController.java]
+2026.08.06 15:27:49 INFO  empty definition using pc, found symbol in pc: jakarta/validation/Valid# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-06\r_empty-definition_15-27-49-616.md")
+2026.08.06 15:29:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 06, 2026 4:22:18 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 06, 2026 7:46:52 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 06, 2026 10:02:32 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 06, 2026 10:59:55 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.08.06 23:13:32 INFO  Shutting down server
+2026.08.06 23:13:32 INFO  Memory monitor stopped
+2026.08.06 23:13:32 INFO  shutting down Metals
+2026.08.06 23:13:32 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+
+2026.08.07 20:39:54 INFO  Started: Metals version 1.6.8 in folders 'C:\gestionApprenant' for client Visual Studio Code 1.132.0.
+2026.08.07 20:39:54 INFO  Memory monitor started
+2026.08.07 20:40:03 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+août 07, 2026 8:51:50 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 07, 2026 8:53:10 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 07, 2026 9:35:04 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 07, 2026 10:24:27 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.08.07 22:40:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+août 07, 2026 10:40:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 5
+2026.08.07 22:40:37 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java
+2026.08.07 22:40:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+2026.08.07 22:40:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+2026.08.07 22:40:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+2026.08.07 22:40:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+août 07, 2026 10:40:43 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 13
+août 07, 2026 10:40:43 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 11
+2026.08.07 22:40:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+2026.08.07 22:41:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:41:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:41:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 07, 2026 10:41:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 19
+2026.08.07 22:41:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:41:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 07, 2026 10:41:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 29
+2026.08.07 22:41:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:41:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:41:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 07, 2026 10:41:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 42
+2026.08.07 22:41:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:43:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\Controlleur\MotojakartaController.java. Using fallback presentation compiler.
+2026.08.07 22:44:00 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:44:13 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:44:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:44:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+août 07, 2026 10:44:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 49
+2026.08.07 22:44:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:44:19 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+août 07, 2026 10:44:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 56
+2026.08.07 22:44:19 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:44:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.07 22:49:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:49:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:49:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+août 07, 2026 10:49:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 61
+2026.08.07 22:49:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:49:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+août 07, 2026 10:49:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 64
+2026.08.07 22:49:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.07 22:50:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:05:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:05:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:05:16 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 66
+2026.08.08 00:05:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:05:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:05:17 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java
+2026.08.08 00:05:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:06 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:06 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:07 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java
+2026.08.08 00:06:07 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:08 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/config/CoreConfig.java. Output:
+
+2026.08.08 00:06:11 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:19 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:06:25 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 90
+2026.08.08 00:06:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:06:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 93
+août 08, 2026 12:06:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 94
+2026.08.08 00:06:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:29 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java
+2026.08.08 00:06:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:29 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/config/CoreConfig.java. Output:
+
+2026.08.08 00:06:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:30 INFO  no build target found for c:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CoreConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:06:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 100
+2026.08.08 00:06:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:45 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:06:45 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:45 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/config/CorsConfig.java. Output:
+
+2026.08.08 00:06:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:06:55 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:06:55 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:08:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:08:11 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:08:11 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:08:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:08:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:08:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:08:58 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:08:58 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:18 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:09:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:24 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java
+août 08, 2026 12:09:24 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 150
+2026.08.08 00:09:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:27 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:09:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:31 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java
+août 08, 2026 12:09:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 164
+2026.08.08 00:09:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:09:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:33 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:09:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:09:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:09:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 179
+2026.08.08 00:10:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:10:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:10:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:10:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:10:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:10:42 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java
+2026.08.08 00:10:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:11 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java
+2026.08.08 00:11:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:13 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java
+2026.08.08 00:11:13 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:13 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CoreConfig.java. Output:
+
+2026.08.08 00:11:13 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:27 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java
+2026.08.08 00:11:27 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CoreConfig.java. Output:
+
+2026.08.08 00:11:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:11:28 INFO  no build target found for c:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CoreConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:11:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 237
+2026.08.08 00:11:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:13:17 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:13:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:13:18 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:13:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:13:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:13:53 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java
+2026.08.08 00:13:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:14:11 INFO  no build target found for c:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:14:11 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:14:11 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java
+2026.08.08 00:14:11 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:14:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:14:13 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:14:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 00:14:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:14:21 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:14:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:15:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:15:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:15:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:21 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:16:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:16:33 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:16:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:00 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:18:00 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:09 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:09 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:18:17 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:20:17 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:20:17 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:21:13 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 386
+2026.08.08 00:21:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:14 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:16 INFO  Created report: Optional[file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CorsConfig.java]
+2026.08.08 00:21:16 INFO  empty definition using pc, found symbol in pc: _empty_/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-21-16-910.md")
+2026.08.08 00:21:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:25 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:21:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:25 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CorsConfig.java. Output:
+
+2026.08.08 00:21:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:30 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:21:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:33 INFO  empty definition using pc, found symbol in pc: _empty_/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-21-16-910.md")
+2026.08.08 00:21:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:21:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 433
+2026.08.08 00:21:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:21:47 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 434
+août 08, 2026 12:21:47 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 435
+2026.08.08 00:21:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:21:47 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 437
+août 08, 2026 12:21:47 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 438
+août 08, 2026 12:21:47 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 440
+2026.08.08 00:21:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:48 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:21:48 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CorsConfig.java. Output:
+
+2026.08.08 00:21:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:21:48 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 448
+2026.08.08 00:21:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:49 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:21:50 WARN  Running javac-semanticdb failed for file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CorsConfig.java. Output:
+
+2026.08.08 00:21:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:53 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:21:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:21:55 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:47 INFO  empty definition using pc, found symbol in pc: _empty_/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-21-16-910.md")
+2026.08.08 00:22:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:22:50 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 489
+2026.08.08 00:22:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:22:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:23:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:23:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:23:51 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:23:51 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:23:52 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:15 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:18 INFO  empty definition using pc, found symbol in pc: _empty_/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-21-16-910.md")
+2026.08.08 00:24:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:24:37 INFO  empty definition using pc, found symbol in pc: _empty_/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-21-16-910.md")
+2026.08.08 00:27:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:27:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:27:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:27:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:27:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:27:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:28:25 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 550
+2026.08.08 00:28:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:29 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:28:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:30 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:40 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:28:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:28:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:29:56 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:29:56 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:29:56 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:29:58 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:30:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:30:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:30:31 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:30:31 INFO  Created report: Optional[file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CorsConfig.java]
+2026.08.08 00:30:31 INFO  empty definition using pc, found symbol in pc: org/springframework/web/servlet/config/annotation/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-30-31-701.md")
+2026.08.08 00:30:31 INFO  Created report: Optional[file:///C:/gestionApprenant/commune/src/main/java/IgoraDIOUF/gestionmotos/commune/config/CorsConfig.java]
+2026.08.08 00:30:31 INFO  empty definition using pc, found symbol in pc: org/springframework/web/servlet/config/annotation/CorsRegistry# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-30-31-825.md")
+2026.08.08 00:32:56 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:33:44 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:33:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:33:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:34:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:34:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:34:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:34:49 INFO  empty definition using pc, found symbol in pc: org/springframework/web/servlet/config/annotation/WebMvcConfigurer# (full report at: "C:\gestionApprenant\.metals\.reports\metals-full\2026-08-08\r_empty-definition_00-30-31-701.md")
+2026.08.08 00:36:48 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:36:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:36:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:41:00 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:41:00 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:41:00 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:44:41 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:44:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:44:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:51:57 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:51:57 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:51:57 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:52:02 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:52:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:52:18 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:52:33 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:52:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:52:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:52:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:52:48 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:24 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:53:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:51 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:53:51 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:51 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:52 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:51 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:53:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:54:11 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:54:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:54:12 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 628
+2026.08.08 00:54:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:54:12 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:54:19 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:56:55 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 00:56:55 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:56:56 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:58:25 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:59:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:59:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+août 08, 2026 12:59:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 640
+2026.08.08 00:59:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:59:43 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 00:59:50 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 01:01:27 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java
+2026.08.08 01:01:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 01:03:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 01:03:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\config\CorsConfig.java. Using fallback presentation compiler.
+2026.08.08 01:03:53 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:03:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:03:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 1:03:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 653
+2026.08.08 01:03:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 1:04:34 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 691
+2026.08.08 01:04:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 1:04:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 692
+2026.08.08 01:04:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 1:04:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 698
+2026.08.08 01:04:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:42 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 01:04:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:43 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:43 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:43 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:44 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 01:04:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 01:04:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 01:04:54 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 1:04:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 724
+2026.08.08 01:05:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 1:05:21 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 766
+2026.08.08 01:05:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\UtilisateurControler.java. Using fallback presentation compiler.
+2026.08.08 01:05:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\UtilisateurControler.java. Using fallback presentation compiler.
+août 08, 2026 1:05:23 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 767
+2026.08.08 01:05:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\UtilisateurControler.java. Using fallback presentation compiler.
+2026.08.08 01:05:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\UtilisateurControler.java. Using fallback presentation compiler.
+août 08, 2026 1:05:23 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 770
+2026.08.08 01:05:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\UtilisateurControler.java. Using fallback presentation compiler.
+2026.08.08 01:06:44 INFO  Shutting down server
+2026.08.08 01:06:44 INFO  Memory monitor stopped
+2026.08.08 01:06:44 INFO  shutting down Metals
+2026.08.08 01:06:44 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+
+2026.08.08 01:06:44 INFO  Exiting server
+2026.08.08 14:19:56 INFO  Started: Metals version 1.6.8 in folders 'C:\gestionApprenant' for client Visual Studio Code 1.132.0.
+2026.08.08 14:19:57 INFO  time: initialize in 0.15s
+2026.08.08 14:19:56 INFO  Memory monitor started
+2026.08.08 14:20:05 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.08.08 14:20:07 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:20:10 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:20:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:20:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:20:36 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:20:41 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:20:49 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:16 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:35 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:35 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 2:22:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 26
+2026.08.08 14:22:37 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 14:22:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 2:22:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 33
+août 08, 2026 2:22:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 34
+2026.08.08 14:22:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:40 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 14:22:40 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:39 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:44 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:45 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:45 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 14:22:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:22:59 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:32 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 14:23:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 2:23:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 60
+2026.08.08 14:23:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+août 08, 2026 2:23:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 61
+2026.08.08 14:23:37 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:38 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 14:23:38 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:23:43 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java
+2026.08.08 14:23:43 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:27:45 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 14:27:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 14:27:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 14:27:47 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 14:27:56 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+2026.08.08 14:27:57 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\MotoJakartaController.java. Using fallback presentation compiler.
+2026.08.08 14:30:46 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\PaiementMoto.java. Using fallback presentation compiler.
+août 08, 2026 3:51:32 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.08.08 16:57:08 INFO  Shutting down server
+2026.08.08 16:57:08 INFO  Memory monitor stopped
+2026.08.08 16:57:08 INFO  shutting down Metals
+2026.08.08 16:57:08 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+
+2026.08.08 16:57:08 INFO  Exiting server
+2026.08.08 18:43:22 INFO  Started: Metals version 1.6.8 in folders 'C:\gestionApprenant' for client Visual Studio Code 1.132.0.
+2026.08.08 18:43:22 INFO  Memory monitor started
+2026.08.08 18:43:26 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.08.08 18:45:55 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Entites\InscriptionMoto.java. Using fallback presentation compiler.
+2026.08.08 19:20:23 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:20:27 WARN  no build target for: C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java
+2026.08.08 19:20:27 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:20:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:20:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:21:42 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:32:58 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:32:58 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:33:01 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:33:01 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+août 08, 2026 7:33:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 17
+août 08, 2026 7:33:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 20
+2026.08.08 19:33:02 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:33:02 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+août 08, 2026 7:33:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 21
+août 08, 2026 7:33:03 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 26
+2026.08.08 19:33:02 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+août 08, 2026 7:33:05 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.08.08 19:33:05 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:33:28 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:40:24 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:46:52 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:48:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\services\PaiementService.java. Using fallback presentation compiler.
+2026.08.08 19:48:20 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:21 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 7:48:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 41
+2026.08.08 19:48:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 7:48:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 50
+2026.08.08 19:48:26 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:29 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 7:48:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 53
+2026.08.08 19:48:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:32 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 7:48:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 56
+août 08, 2026 7:48:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 58
+2026.08.08 19:48:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:48:45 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 7:48:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 67
+2026.08.08 19:59:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:59:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 7:59:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+AVERTISSEMENT: Unmatched cancel notification for request id 71
+2026.08.08 19:59:33 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:59:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 19:59:34 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+2026.08.08 20:00:22 INFO  no build target found for C:\gestionApprenant\commune\src\main\java\IgoraDIOUF\gestionmotos\commune\Controleurs\PaiementController.java. Using fallback presentation compiler.
+août 08, 2026 9:10:33 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+août 08, 2026 9:16:10 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFOS: Unsupported notification method: $/setTrace
+2026.08.08 21:37:27 INFO  Shutting down server
+2026.08.08 21:37:27 INFO  Memory monitor stopped
+2026.08.08 21:37:27 INFO  shutting down Metals
+2026.08.08 21:37:27 INFO  Exiting server
+2026.08.08 21:37:28 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+

@@ -13,7 +13,7 @@ export const routes: Routes = [
     //dans cette partie nous definissons les routes pour que
  //   les composants communiquent ensembles
                 //----------*****--------
-    
+   { path: "", redirectTo: "accueillir", pathMatch: "full" },
    {path:"accueillir", component:Accueil},
    {path:"connecter", component:Connection},
    {path:"identifier", component:Identification},   
@@ -22,5 +22,5 @@ export const routes: Routes = [
    {path:"informer", component:Actualites},
    {path:"contacter", component:Contact},
   {path:"**", component:Erreur},
-   { path: "", redirectTo: "accueillir", pathMatch: "full" }
+  
 ];
