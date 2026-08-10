@@ -2,7 +2,7 @@
    
     <div class="min-w-full max-w-lg">
         <h1 class=" text-center items-center content-center bg-blue-500 font-bold  text-4xl font-serif text-white w-lg rounded-3xl">
-            PAIEMENT DES TAXES</h1>
+            PAIEMENT DES TAXES</h1>  
         <form [formGroup] ="payementsForme" (ngSubmit)="onValider()" class="flex flex-col gap-4 p-4 w-ful">
              <!--div class="inline-block mr-2">
             <label for="Numeros" class="mr-4">C.I.N</label>
@@ -80,33 +80,37 @@
             
             <input type="submit" value="Valider"  [disabled]="payementsForme.invalid" class="bg-green-700 min-w-full h-10 rounded-full hover:bg-white hover:text-blue-600 disabled:bg-green-400">
              <input type="button" value="Lister" (click)="onLister()" class="bg-lime-500 min-w-full h-10 rounded-ful hover:text-white"> 
-        
+              <input type="button" value="retour" (click)="reinitialiserMonFormulaire()">
           
       </form>
     </div>
   
 </div>
+
 <div>
+
     <h1 class="mb-6 text-center rounded-t-mditems-center content-center bg-blue-500 font-bold  text-4xl font-serif text-white w-lg rounded-3xl">
         LISTE DES PAIEMENTS</h1>
-    <table class=" w-lg  min-w-full mb-20 ml-10">
+        <div>
+        @if(listePaiement.length>0){
+    <table class=" w-lg  min-w-full mb-20 ml-10 border-separate border-spacing-y-1  border-spacing-x-1">
+        
       <thead class="font-bold bg-gray-50 rounded-3xl "><td class="border-2 border-gray-600">PrenompTransporteur</td> <td class="border-2 border-gray-600">NomTransporteur</td> <td class="border-2 border-gray-600">Montant</td> <td class="border-2 border-gray-600">Telephone</td><td class="border-2 border-gray-600">prenomAgent</td> <td class="border-2 border-gray-600">nomAgent</td> <td class="border-2 border-gray-600">datePaiement</td></thead>
-@for (listes of listePaiement; track listes.idPaiement) {
-  
-<tbody class="mt-4" >
-  <tr>
-  <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.prenomTransporteur }}</td>
-   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.nomTransporteur }} </td>
-   <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.montantPaiement }}</td>
-   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.telephoneTransporteur }} </td>
+      @for(listes of listePaiement; track listes.idPaiement){
 
-   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.prenomAgent }} </td>
-   <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.nomAgent }}</td>
-   <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.datePaiement }} </td>
-   <td class="text-blue-700 font-bold text-sm "> <button (click)="onSupprimer()" class="bg-red-500  h-6 rounded-md text-white"> supprimer</button> <input type="button" value="Modifierr" (click)="onModifier()" class="bg-blue-400  h-6 rounded-full hover:text-white ">  </td>
-  </tr>
-</tbody>}
-</table>
+      <tbody class="mt-4 " >
+       <tr>
+       <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.prenomTransporteur }}</td>
+       <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.nomTransporteur }} </td>
+       <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.montantPaiement }}</td>
+       <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.telephoneTransporteur }} </td>
+
+       <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.prenomAgent }} </td>
+      <td class="font-serif text-sm border-2 text-gray-500 border-gray-400 row-span-5">{{ listes.nomAgent }}</td>
+      <td class="text-gray-500 font-serif text-sm border-2 border-gray-400">{{ listes.datePaiement }} </td>
+       <td class="text-blue-700 font-bold text-sm "> <button (click)="onSupprimer(listes.idPaiement)" class="bg-red-500  h-6 rounded-md text-white"> supprimer</button> <input type="button" value="Modifier" (click)="onModifier(listes.idPaiement)" class="bg-blue-400  h-6 rounded-full hover:text-white ">  </td>
+      </tr>
+    </tbody>}
+</table>}
 </div>
-  
-
+</div>

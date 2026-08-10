@@ -14,7 +14,9 @@ import { PaiementService } from '../../Services/paiement-service';
   styleUrl: './payement.css',
 })
 export class Payement {
+
   listePaiement: any[] = [];
+   
 
   payementsForme = new FormGroup({
  // identificationNationale: new FormControl('',[Validators.required, Validators.maxLength(13), Validators.minLength(13)] ),
@@ -24,23 +26,27 @@ export class Payement {
    telephoneTransporteur: new FormControl('',[ Validators.required, Validators.pattern("^[0-9]{9}$")]),
    prenomAgent: new FormControl('',[ Validators.required ]),
    nomAgent: new FormControl('',[ Validators.required ]),
-   datePaiement: new FormControl('2026-08-01',[ Validators.required ])
-  });
+   datePaiement: new FormControl('',[ Validators.required ]),});
 
     constructor(private PaiementService: PaiementService){}
-  onValider(){
 
+      
+  onValider(){
+    
     if (this.payementsForme.invalid) {
    this.payementsForme.markAllAsTouched();
    return;
 }
   //const payementsForme.get('prenomTransport')= 'pconducteur';
     const paiement=this.payementsForme.value;
-
+    
     this.PaiementService.ajouterPaiement(paiement).subscribe({
-      next: (reponse) => alert('paiement bien éffectué!')
+      next: (reponse) => {alert('paiement bien éffectué!');
+      this.reinitialiserMonFormulaire();
+        this.onLister();}
     });
   }
+
   onLister(){
     
     this.PaiementService.listeDeTousLesPaiements().subscribe({
@@ -51,31 +57,35 @@ export class Payement {
     });
   }
 
-  onSupprimer(){
-    this.PaiementService.supprimerUnPaiment(this.listePaiement[0].idPaiement).subscribe({
+  onSupprimer(idPaiement: number){
+    if(confirm("voulez vous vraiment supprimer le paiement?")){
+    this.PaiementService.supprimerUnPaiment(idPaiement).subscribe({
       next: (reponse) => {
         alert('Paiement supprimé avec succès!');
         this.onLister(); // Recharger la liste des paiements
       }
-    });
+    });}
   }
-  onModifier(idPaiement?: number){
-    const modifi = this.payementsForme.value;
 
-    const id = idPaiement ?? this.listePaiement[0]?.idPaiement;
-    if (!id) {
-      alert('Aucun paiement sélectionné pour la modification.');
-      return;
-    }
-    this.PaiementService.modifierPaiment(id, modifi).subscribe({
-      next: () =>{
+
+  onModifier(idPaiement: number){
+  
+    const modifi =this.payementsForme.value;
+    
+    this.PaiementService.modifierPaiement(idPaiement, modifi).subscribe({
+      next:(reponse) =>{
         alert('Le paiement est modifié');
-        this.onLister();
+        
       },
-      error: (err) => {
-        console.error(err);
-        alert('Erreur lors de la modification du paiement.');
+      error: (err)=>{
+        alert('auncune information à modifier');
       }
+      
     });
   }
+  reinitialiserMonFormulaire(){
+  this.payementsForme.reset();
 }
+
+}
+

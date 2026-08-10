@@ -24,8 +24,8 @@ export class PaiementService {
   }
 
 
-  modifierPaiment(id: number, modifi: any ){
-    return this.http.put(`${this.apiUrl}/${id}` , modifi);
+  modifierPaiement(idPaiement: number, modifi:any ){
+    return this.http.put(`${this.apiUrl}/${idPaiement}`, modifi);
   }
  
 
